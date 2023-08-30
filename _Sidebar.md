@@ -1,6 +1,6 @@
-<h2>📖 페이지 소개</h2>
-<ul>
-<li>🗃️ 이슈 리스트 페이지</li>
-<li>📋 이슈 상세 페이지</li>
-<li>🚨 Not Found 페이지</li>
+<h2><a href='https://github.com/plou102/pre-onboarding-12th-2.wiki.git'>📖 페이지 소개</a></h2>
+ <ul>
+  <li>🗃️ 이슈 리스트 페이지</li>
+  <li>📋 이슈 상세 페이지</li>
+  <li>🚨 Not Found 페이지</li>
 </ul>

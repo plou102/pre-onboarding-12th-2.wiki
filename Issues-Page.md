@@ -1,1 +1,1 @@
-Welcome to the pre-onboarding-12th-2 wiki!
+## 🗃️ 리스트 페이지

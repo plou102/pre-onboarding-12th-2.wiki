@@ -1,0 +1,1 @@
+[repo](https://github.com/plou102/pre-onboarding-12th-2) | [issues page](https://pre-issues-page.netlify.app/)
